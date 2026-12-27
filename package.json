@@ -2,6 +2,14 @@
   "name": "git-test-project",
   "version": "1.0.0",
   "description": "",
+  "homepage": "https://github.com/harithavidu-web/mkdir-git-test-project#readme",
+  "bugs": {
+    "url": "https://github.com/harithavidu-web/mkdir-git-test-project/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/harithavidu-web/mkdir-git-test-project.git"
+  },
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
